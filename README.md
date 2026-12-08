@@ -1,4 +1,4 @@
-# 🚀 CodeFusion (DevSync AI) — Collaborative Code Editor
+# 🚀 CodeFusion (DevSync AI) — Collaborative Code Editor 
 
 > **A real-time collaborative coding environment with integrated WebRTC video interviews and an AI-powered Gemini assistant.**
 
